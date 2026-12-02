@@ -1,7 +1,7 @@
 
 <?php
 require_once 'templates/header.php';
-require_once 'libs/movies.php';
+require_once 'libs/movie.php';
 
 // Récupération de l'index dans l'URL
 $index = isset($_GET["id"]) ? (int) $_GET["id"] : -1;
@@ -14,16 +14,16 @@ $movie = getMovieByIndex($index);
 
 <?php if ($movie !== null) { ?>
 
-    <h2><?php echo($movie["title"]); ?></h2>
+    <h2><?php echo htmlspecialchars($movie["title"]); ?></h2>
 
     <p>
         <strong>Résumé :</strong>
-        <?php echo($movie["summary"]); ?>
+        <?php echo htmlspecialchars($movie["summary"]); ?>
     </p>
 
     <p>
         <strong>Date de sortie :</strong>
-        <?php echo($movie["release_date"]); ?>
+        <?php echo htmlspecialchars($movie["release_date"]); ?>
     </p>
 
 <?php } else { ?>

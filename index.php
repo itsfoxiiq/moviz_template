@@ -31,9 +31,10 @@
 <?php require_once "templates/footer.php" ?>
 
 
+
 <?php
 require_once 'templates/header.php';
-require_once 'libs/movies.php';
+require_once 'libs/movie.php';
 
 $movies = getMovies();
 ?>
@@ -46,7 +47,7 @@ $movies = getMovies();
 
         <li>
             <strong>
-                <?php echo($movie["title"]); ?>
+                <?php echo htmlspecialchars($movie["title"]); ?>
             </strong>
 
             <a href="templates/details.php?id=<?php echo $index; ?>">
