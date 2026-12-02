@@ -1,6 +1,6 @@
 
 <?php
-require_once 'templates/header.php';
+require_once 'header.php';
 require_once 'libs/movies.php';
 
 // Récupération de l'index dans l'URL
