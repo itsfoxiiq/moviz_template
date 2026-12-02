@@ -1,7 +1,7 @@
 
 <?php
 require_once 'header.php';
-require_once 'libs/movies.php';
+require_once 'moviz_template/libs/movies.php';
 
 // Récupération de l'index dans l'URL
 $index = isset($_GET["id"]) ? (int) $_GET["id"] : -1;

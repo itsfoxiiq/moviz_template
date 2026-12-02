@@ -41,7 +41,7 @@ $movies = getMovies();
 
 <?php
 require_once 'templates/header.php';
-require_once 'libs/movies.php';
+require_once 'moviz_template/libs/movies.php';
 
 $movies = getMovies();
 ?>
