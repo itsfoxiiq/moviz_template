@@ -35,5 +35,5 @@ $movie = getMovieByIndex($index);
 <a href="index.php">Retour à la liste</a>
 
 <?php
-require_once 'templates/footer.php';
+require_once 'footer.php';
 ?>
