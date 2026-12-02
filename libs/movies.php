@@ -28,10 +28,15 @@ function getMovies() {
 
 // Fonction qui retourne un film selon son index
 function getMovieByIndex(int $index) {
-
     $movies = getMovies();
 
-    return $movies[$index] ?? null;
+    foreach ($movies as $key => $movie) {
+        if ($key === $index) {
+            return $movie;
+        }
+    }
+
+    return null;
 }
 
 ?>
