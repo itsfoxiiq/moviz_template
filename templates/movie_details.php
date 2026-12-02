@@ -1,0 +1,39 @@
+
+<?php
+require_once 'header.php';
+require_once 'libs/movie.php';
+
+
+$index = isset($_GET["id"]) ? (int) $_GET["id"] : -1;
+
+// Récupération du film
+$movie = getMovieByIndex($index);
+?>
+
+<h1>Détails du film</h1>
+
+<?php if ($movie !== null) { ?>
+
+    <h2><?php echo($movie["title"]); ?></h2>
+
+    <p>
+        <strong>Résumé :</strong>
+        <?php echo($movie["summary"]); ?>
+    </p>
+
+    <p>
+        <strong>Date de sortie :</strong>
+        <?php echo($movie["release_date"]); ?>
+    </p>
+
+<?php } else { ?>
+
+    <p>Film introuvable.</p>
+
+<?php } ?>
+
+<a href="index.php">Retour à la liste</a>
+
+<?php
+require_once 'footer.php';
+?>

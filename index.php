@@ -29,3 +29,35 @@
   </div>
 
 <?php require_once "templates/footer.php" ?>
+
+
+<?php
+require_once 'header.php';
+require_once 'libs/movie.php';
+
+$movies = getMovies();
+?>
+
+<h1>Liste des films</h1>
+
+<ul>
+
+    <?php foreach ($movies as $index => $movie) { ?>
+
+        <li>
+            <strong>
+                <?php echo($movie["title"]); ?>
+            </strong>
+
+            <a href="movie_details.php?id=<?php echo $index; ?>">
+                En savoir plus
+            </a>
+        </li>
+
+    <?php } ?>
+
+</ul>
+
+<?php
+require_once 'footer.php';
+?>
