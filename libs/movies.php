@@ -27,7 +27,7 @@ function getMovies() {
 
 
 // Fonction qui retourne un film selon son index
-function getMovieByIndex($index) {
+function getMovieByIndex(int $index) {
 
     $movies = getMovies();
 
