@@ -59,5 +59,5 @@ $movies = getMovies();
 </ul>
 
 <?php
-require_once 'footer.php';
+require_once 'templates/footer.php';
 ?>
