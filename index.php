@@ -49,7 +49,7 @@ $movies = getMovies();
                 <?php echo($movie["title"]); ?>
             </strong>
 
-            <a href="movie_details.php?id=<?php echo $index; ?>">
+            <a href="details.php?id=<?php echo $index; ?>">
                 En savoir plus
             </a>
         </li>
