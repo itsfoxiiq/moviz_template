@@ -1,7 +1,7 @@
 
 <?php
 require_once 'templates/header.php';
-require_once 'libs/movie.php';
+require_once 'libs/movies.php';
 
 // Récupération de l'index dans l'URL
 $index = isset($_GET["id"]) ? (int) $_GET["id"] : -1;
