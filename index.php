@@ -2,7 +2,7 @@
 require_once "libs/pdo.php";
 require_once "templates/header.php";
 require_once 'libs/movies.php';
-$movies = getMovies();
+$movies = getMovies($pdo);
 ?>
 
 <div class="container col-xxl-8 px-4 py-5">
@@ -44,7 +44,7 @@ $movies = getMovies();
 require_once 'templates/header.php';
 require_once 'libs/movies.php';
 
-$movies = getMovies();
+$movies = getMovies($pdo);
 ?>
 
 <h1>Liste des films</h1>
@@ -71,7 +71,7 @@ $movies = getMovies();
 <div class="container">
     <?php if (isset($_GET['id'])) {
         $id = $_GET['id'];
-        $movie = getMovieByIndex($id);
+        $movie = getMovieByIndex($id, $pdo);
         ?>
     <h1><?= htmlspecialchars($movie["title"]); ?></h1>
     <p><?= htmlspecialchars($movie["summary"]); ?></p>

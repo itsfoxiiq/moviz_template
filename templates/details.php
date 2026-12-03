@@ -7,7 +7,7 @@ require_once __DIR__ . '/../libs/movies.php';
 $index = isset($_GET["id"]) ? (int) $_GET["id"] : -1;
 
 // Récupération du film
-$movie = getMovieByIndex($index);
+$movie = getMovieByIndex($index , $pdo);
 ?>
 
 <h1>Détails du film</h1>
