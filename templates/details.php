@@ -32,7 +32,7 @@ $movie = getMovieByIndex($index);
 
 <?php } ?>
 
-<a href="moviz_template/index.php">Retour à la liste</a>
+<a href="../index.php">Retour à la liste</a>
 
 <?php
 require_once 'footer.php';
