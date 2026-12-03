@@ -15,7 +15,7 @@ function getMovies(PDO $pdo) {
 // Fonction qui retourne un film selon son index
 function getMovieById(int $id, PDO $pdo) {
     $query = $pdo->prepare("SELECT * FROM movies WHERE id = :id");
-    $query->bindParam(':id', $id, PDO::PARAM_INT);
+    $query->bindValue(':id', $id, PDO::PARAM_INT);
     $query->execute();
     $movie = $query->fetch(PDO::FETCH_ASSOC);
 
