@@ -57,7 +57,7 @@ $movies = getMovies();
                 <?php echo htmlspecialchars($movie["title"]); ?>
             </strong>
 
-            <a href="details.php?id=<?php echo $index; ?>">
+            <a href="templates/details.php?id=<?php echo $index; ?>">
                 En savoir plus
             </a>
         </li>
@@ -66,6 +66,10 @@ $movies = getMovies();
 
 </ul>
 
+<div class="container">
+    <h1>Titre des films</h1>
+    <p>Resumé</p>
+</div>
 <?php
 require_once 'templates/footer.php';
 ?>
