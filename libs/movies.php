@@ -13,11 +13,11 @@ function getMovies(PDO $pdo) {
 
 
 // Fonction qui retourne un film selon son index
-function getMovieByIndex(int $index, PDO $pdo) {
+function getMovieById(int $id, PDO $pdo) {
     $movies = getMovies($pdo);
 
     foreach ($movies as $key => $movie) {
-        if ($key === $index) {
+        if ($key === $id) {
             return $movie;
         }
     }

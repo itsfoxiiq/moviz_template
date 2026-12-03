@@ -71,7 +71,7 @@ $movies = getMovies($pdo);
 <div class="container">
     <?php if (isset($_GET['id'])) {
         $id = $_GET['id'];
-        $movie = getMovieByIndex($id, $pdo);
+        $movie = getMovieById($id, $pdo);
         ?>
     <h1><?= htmlspecialchars($movie["title"]); ?></h1>
     <p><?= htmlspecialchars($movie["summary"]); ?></p>
