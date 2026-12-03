@@ -66,10 +66,18 @@ $movies = getMovies();
 
 </ul>
 
+    
 <div class="container">
-    <h1>Titre des films</h1>
-    <p>Resumé</p>
+    <?php if (isset($_GET['id'])) {
+        $id = $_GET['id'];
+        $movie = getMovieByIndex($id);
+        ?>
+    <h1><?= htmlspecialchars($movie["title"]); ?></h1>
+    <p><?= htmlspecialchars($movie["summary"]); ?></p>
 </div>
+<?php } else { ?>
+    <p>Film non trouvé.</p>
+<?php } ?>
 <?php
 require_once 'templates/footer.php';
 ?>
