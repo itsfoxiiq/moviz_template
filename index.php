@@ -41,7 +41,7 @@ $movies = getMovies();
 
 <?php
 require_once 'templates/header.php';
-require_once __DIR__ . '/../libs/movies.php';
+require_once 'libs/movies.php';
 
 $movies = getMovies();
 ?>
@@ -57,7 +57,7 @@ $movies = getMovies();
                 <?php echo htmlspecialchars($movie["title"]); ?>
             </strong>
 
-            <a href="templates/details.php?id=<?php echo $index; ?>">
+            <a href="details.php?id=<?php echo $index; ?>">
                 En savoir plus
             </a>
         </li>
